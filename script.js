@@ -194,7 +194,7 @@ function displayContainers() {
 document.getElementById("containerForm")?.addEventListener("submit", event => {
     event.preventDefault();
 
-    let id = document.getElementById("containerId").value.trim();
+    let id = document.getElementById("containerId").value.trim().toUpperCase();
 
     if (containers.some(c => c.id.toLowerCase() === id.toLowerCase())) {
         showMessage("Container ID already exists.", "error");
