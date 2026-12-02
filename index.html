@@ -56,8 +56,11 @@
                 <h2>Container Management</h2>
 
                 <form id="containerForm">
-                    <input type="text" id="containerId"
-                        placeholder="Container ID" required>
+                   <input type="text" id="containerId"
+                          placeholder="Container ID"
+                          pattern="[A-Za-z]{4}[0-9]{7}"
+                          title="Enter 4 letters followed by 7 digits (e.g. MSCU1234567)"
+                          maxlength="11" required>
 
                     <select id="containerType" required>
                         <option value="">Select Type</option>
@@ -73,7 +76,10 @@
                     </select>
 
                     <input type="text" id="destination"
-                        placeholder="Destination" required>
+                           placeholder="Destination"
+                           pattern="[A-Za-z ]+"
+                           title="Destination must contain alphabets only"
+                           required>
 
                     <button type="submit">Add Container</button>
                 </form>
@@ -101,13 +107,21 @@
 
                 <form id="vesselForm">
                     <input type="text" id="vesselName"
-                        placeholder="Vessel Name" required>
+                           placeholder="Vessel Name"
+                           pattern="[A-Za-z ]+"
+                           title="Vessel name must contain alphabets only"
+                           required>
 
                     <input type="text" id="vesselId"
-                        placeholder="Vessel ID" required>
-
+                           placeholder="Vessel ID"
+                           pattern="[0-9]+"
+                           title="Vessel ID must contain numbers only"
+                           required>
                     <input type="text" id="voyageNumber"
-                        placeholder="Voyage Number" required>
+                           placeholder="Voyage Number"
+                           pattern="[0-9]+"
+                           title="Voyage Number must contain numbers only"
+                           required>
 
                     <button type="submit">Add Vessel</button>
                 </form>
@@ -132,14 +146,23 @@
                     <input type="text" id="yardContainerId"
                         placeholder="Container ID" required>
 
-                    <input type="text" id="yardName"
-                        placeholder="Yard Name" required>
+                   <input type="text" id="yardName"
+                          placeholder="Yard Name"
+                          pattern="[A-Za-z ]+"
+                          title="Yard name must contain alphabets only"
+                          required>
 
                     <input type="text" id="blockNumber"
-                        placeholder="Block Number" required>
+                           placeholder="Block Number"
+                           pattern="[A-Za-z]+"
+                           title="Block number must contain letters only"
+                           required>
 
                     <input type="text" id="slotNumber"
-                        placeholder="Slot Number" required>
+                           placeholder="Slot Number"
+                           pattern="[A-Za-z]+"
+                           title="Slot number must contain letters only"
+                           required>
 
                     <button type="submit">Assign Location</button>
                 </form>
